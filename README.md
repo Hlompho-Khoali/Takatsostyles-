@@ -20,10 +20,9 @@ The platform includes administrative functionality to support store operations a
 - Database Integration:\*\* Use Supabase to support application data and order management.
 - Responsive Design:\*\* Optimise the shopping experience across desktop and mobile devices.
 
-# Technology Stack
+## Technology Stack
 
 | Technology | Purpose |
-
 |---|---|
 | Next.js | Application framework |
 | React | User interface development |
